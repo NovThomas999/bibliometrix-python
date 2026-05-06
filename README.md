@@ -137,6 +137,10 @@ Install dependencies:
 ```bash
 pip install -r requirements.txt
 ```
+Installing dependencies on macOS
+```bash
+pip install -r requirements_macOS.txt
+```
 
 ### Run the application
 
